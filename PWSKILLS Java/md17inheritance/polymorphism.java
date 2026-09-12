@@ -72,5 +72,5 @@ public class polymorphism {
         c.print(a);
         c.print(b);
 
-    }   
+    }
 }

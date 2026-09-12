@@ -23,3 +23,9 @@ public class Account {
         return this.password;
     }
 }
+
+public class B extends Account{
+    public void show(){
+        System.out.println("inside class B");
+    }
+}

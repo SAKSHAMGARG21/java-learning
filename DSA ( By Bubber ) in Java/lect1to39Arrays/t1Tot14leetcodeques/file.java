@@ -157,13 +157,15 @@ public class file {
 
         // complement of the number
         // int n = sc.nextInt();
-        // int m = n;
-        // int mask = 0;
-        // while (m != 0) {
-        // mask = m << 1 | 1;
-        // m = m >> 1;
+
+        // int mask = 1;
+
+        // while (mask < n) {
+        //     mask = (mask << 1) | 1;
         // }
-        // int res= (~n) & mask;
+
+        // int res = (~n) & mask;
+
         // System.out.println(res);
 
         // pair sum

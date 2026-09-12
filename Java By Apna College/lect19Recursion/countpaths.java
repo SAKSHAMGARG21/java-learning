@@ -1,3 +1,5 @@
+
+// count the number of paths from top left to bottom right of a m*n matrix
 public class countpaths {
     public static int countpath(int i, int j, int n, int m) {
         if (i == n || j == m) {

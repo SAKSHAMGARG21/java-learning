@@ -16,6 +16,6 @@ public class arrSortedcheck {
         int[] arr = { 1, 1, 3, 4, 5, 6 };
 
         System.out.println(checkarrissorted(arr, 0));
-
+        
     }
 }

@@ -1,5 +1,3 @@
-package lect2VariableInJava;
-
 // package apnacollege;
 import java.util.*;
 

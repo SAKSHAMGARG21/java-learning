@@ -19,9 +19,9 @@ public class f1 {
         // System.out.println("Pattern 2");
         // for (int i = 0; i < n; i++) {
         // for (int j = 0; j < n; j++) {
-        // if (i == 0 || j == 0 || j == n - 1 || i == n - 1) {
+        // if (i == 0 || j == 0 || i == n - 1 || j == n - 1) {
         // System.out.print("* ");
-        // } else {
+        // }else {
         // System.out.print(" ");
         // }
         // }
@@ -66,28 +66,6 @@ public class f1 {
         // }
 
         // System.out.println("Pattern 7");
-        // int j,k;
-        // for (int i = 0; i < n; i++) {
-        // if (i%2!=0){
-        // k=1;
-        // j=0;
-        // }
-        // else{
-        // k=0;
-        // j=1;
-        // }
-        // for (int l = 0; l <= i; l++) {
-        // if (l%2!=0){
-        // System.out.print(k);
-        // }
-        // else{
-        // System.out.print(j);
-        // }
-        // }
-        // System.out.println();
-        // }
-
-        // System.out.println("Pattern 7");-
         // int j, k;
         // for (int i = 0; i < n; i++) {
         // if (i % 2 != 0) {
@@ -107,34 +85,54 @@ public class f1 {
         // System.out.println();
         // }
 
+        // System.out.println("Pattern 7");
+        // int j, k;
         // for (int i = 0; i < n; i++) {
-        // for (int j = 0; j < i; j++) {
-        // System.out.print("*");
+        // if (i % 2 != 0) {
+        // k = 1;
+        // j = 0;
+        // } else {
+        // k = 0;
+        // j = 1;
         // }
-
-        // for(int j=0;j<2*n-2*i-2;j++){
-        // System.out.print(" ");
+        // for (int l = 0; l <= i; l++) {
+        // if (l % 2 != 0) {
+        // System.out.print(k);
+        // } else {
+        // System.out.print(j);
         // }
-
-        // for (int j = 0; j < i; j++) {
-        // System.out.print("*");
         // }
         // System.out.println();
         // }
-        // for (int i = 0; i < n; i++) {
-        // for (int j = 0; j < n-i-1; j++) {
-        // System.out.print("*");
-        // }
 
-        // for(int j=0;j<=2*i-1;j++){
-        // System.out.print(" ");
-        // }
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < i; j++) {
+                System.out.print("*");
+            }
 
-        // for (int j = 0; j < n-i-1; j++) {
-        // System.out.print("*");
-        // }
-        // System.out.println();
-        // }
+            for (int j = 0; j < 2 * n - 2 * i - 2; j++) {
+                System.out.print(" ");
+            }
+
+            for (int j = 0; j < i; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n - i - 1; j++) {
+                System.out.print("*");
+            }
+
+            for (int j = 0; j <= 2 * i - 1; j++) {
+                System.out.print(" ");
+            }
+
+            for (int j = 0; j < n - i - 1; j++) {
+                System.out.print("*");
+            }
+            System.out.println();
+        }
 
         // for (int i = 0; i < n; i++) {
         // for (int j = 0; j < n-i; j++) {
@@ -199,23 +197,23 @@ public class f1 {
         // }
 
         // for (int i = 0; i < n; i++) {
-        //     char ch = (char)('A' + n-1);
-        //     for (int j = 0; j < n; j++) {
-        //         System.out.print((char)(ch-j)+" ");
-        //     }
-        //     System.out.println();
-        // }                     
-        
+        // char ch = (char) ('A' + n - 1);
+        // for (int j = 0; j < n; j++) {
+        // System.out.print((char) (ch - j) + " ");
+        // }
+        // System.out.println();
+        // }
+
         for (int i = 0; i < n; i++) {
             for (int j = 0; j <= i; j++) {
-                if (j==0 || j==i){
-                    if(j==0){
+                if (j == 0 || j == i) {
+                    if (j == 0) {
                         System.out.print("1");
-                    }else{
+                    } else {
                         System.out.print("*1");
                     }
-                }else{
-                    System.out.print("*"+(i));
+                } else {
+                    System.out.print("*" + (i));
                 }
             }
             System.out.println();

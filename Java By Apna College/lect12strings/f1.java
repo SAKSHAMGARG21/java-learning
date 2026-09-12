@@ -28,8 +28,8 @@ public class f1 {
             System.out.println("Strings are equal");
         } else {
             System.out.println("String is not equal");
-        }
-
+        } 
+            
         if (st1 == st2) {
             System.out.println("Strings are equal");
         } else {
@@ -86,10 +86,12 @@ public class f1 {
         // String str = Float.toString(f);
         // System.out.println(str); // Output: 12.34
 
-        // double d = 24.456756;
-        // String str = String.format("%.3f",d);
-        // System.out.println(str); // Output: 12.34
-        // System.out.format("%.2f",d);
+        double d = 24.456756;
+        String str = String.format("%.3f",d);
+        System.out.println(str);
+        System.out.format("%.2f",d);
+
+        System.out.println();
 
         // float f = 12.34f;
         // String str = String.format("%.2f", f);
@@ -107,8 +109,12 @@ public class f1 {
         // strings are Immutable in java
 
         // double d = 24.456756;
-        // double r = getfloatval(d);
-        // System.out.println(r);
+        double r = getfloatval(d);
+        System.out.println(r);
+
+        String s = "Hello";
+        System.out.println(s.startsWith("Helloer"));
+        System.out.println(s.endsWith(""));
     }
 
     public static double getfloatval(double r) {

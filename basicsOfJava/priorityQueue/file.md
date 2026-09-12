@@ -21,7 +21,7 @@ public class PriorityQueueExample {
             System.out.print(pq.poll() + " ");
         }
     }
-}
+}3
 ```
 
 **Explanation:**

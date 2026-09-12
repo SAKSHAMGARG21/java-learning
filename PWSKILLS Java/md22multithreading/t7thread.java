@@ -22,7 +22,7 @@ public class t7thread {
     
         Demo d = new Demo();
 
-        Thread t1=new Thread(d);
+        Thread t1 = new Thread(d);
         t1.start();
     }
     

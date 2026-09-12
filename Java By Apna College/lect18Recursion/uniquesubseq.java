@@ -16,7 +16,7 @@ public class uniquesubseq {
     }
 
     public static void main(String[] args) {
-        String str = "aaa";
+        String str = "abc";
         HashSet<String> set = new HashSet<>();
         subsequence(str, 0, "", set);
     }

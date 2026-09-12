@@ -6,7 +6,7 @@ public class t15Bookallocation {
         int stcnt = 1;
         int pagessum = 0;
         for (int i = 0; i < n; i++) {
-            if (pagessum + arr[i] <= mid && m <= n) {
+            if (pagessum + arr[i] <= mid) {
                 pagessum += arr[i];
             } else {
                 stcnt++;
@@ -25,6 +25,8 @@ public class t15Bookallocation {
         for (int i : arr) {
             e += i;
         }
+
+        if (m > n) return -1;
         int ans = -1;
         while (s <= e) {
             int mid = s + (e - s) / 2;

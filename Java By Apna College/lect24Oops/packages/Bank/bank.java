@@ -22,6 +22,11 @@ class Account {
         return this.password;
     }
 }
+// class B extends Account{
+//     public void show(){
+//         System.out.println("inside class B");
+//     }
+// }
 
 public class bank {
     public static void main(String[] args) {
@@ -32,6 +37,12 @@ public class bank {
         // we can't not access this field outside the class we use getters & setters to
         // set or get the password field in back class
         // u1.password = 1234;
+
+        // B obj = new B();
+        // obj.show();
+        // obj.email = "arya@gmail.com";
+        // System.out.println(obj.email);
+
 
         u1.setpass(2134);
         System.out.println(u1.getpass());

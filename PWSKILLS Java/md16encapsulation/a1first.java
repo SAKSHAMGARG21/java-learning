@@ -165,13 +165,58 @@
 // }
 // }
 
+// class std {
+//     private int age;
+//     private String name;
+
+//     // constructor overloading
+//     // default constructor
+//     public std() {
+//         System.out.println("this is default constructor");
+//         age = 23;
+//         name = "thor";
+//     }
+
+//     // prameterised constructor
+//     public std(String name) {
+//         this.name = name;
+//         age = 45;
+//     }
+
+//     public std(String name, int age) {
+//         this.age = age;
+//         this.name = name;
+//     }
+
+//     public void disp() {
+//         System.out.println(name);
+//         System.out.println(age);
+//     }
+// }
+
+// public class a1first {
+//     public static void main(String[] args) {
+
+//         std obj = new std();
+//         obj.disp();
+//         std obj1 = new std("tony");
+//         obj1.disp();
+//         std obj2 = new std("tony", 312);
+//         obj2.disp();
+//     }
+// }
+
 class std {
     private int age;
     private String name;
 
-    // constructor overloading
+    // This() vs super() method call
+
+    // this() constructor call is use for call the constructor in the same class
+    // super() is use for call the constructor in the parent class
     // default constructor
     public std() {
+        this("walter", 73);
         System.out.println("this is default constructor");
         age = 23;
         name = "thor";
@@ -179,6 +224,7 @@ class std {
 
     // prameterised constructor
     public std(String name) {
+        this();
         this.name = name;
         age = 45;
     }
@@ -201,54 +247,8 @@ public class a1first {
         obj.disp();
         std obj1 = new std("tony");
         obj1.disp();
-        std obj2 = new std("tony", 312);
-        obj2.disp();
+        // std obj2 = new std("loki",312);
+        // obj2.disp();
+
     }
 }
-
-// class std {
-// private int age;
-// private String name;
-
-// // This() vs super() method call
-
-// // this() constructor call is use for call the constructor in the same class
-// // super() is use for call the constructor in the parent class
-// // default constructor
-// public std() {
-// this("walter", 73);
-// System.out.println("this is default constructor");
-// age = 23;
-// name = "thor";
-// }
-
-// // prameterised constructor
-// public std(String name) {
-// this();
-// this.name = name;
-// age = 45;
-// }
-
-// public std(String name, int age) {
-// this.age = age;
-// this.name = name;
-// }
-
-// public void disp() {
-// System.out.println(name);
-// System.out.println(age);
-// }
-// }
-
-// public class a1first {
-// public static void main(String[] args) {
-
-// std obj = new std();
-// obj.disp();
-// std obj1 = new std("tony");
-// obj1.disp();
-// // std obj2 = new std("loki",312);
-// // obj2.disp();
-
-// }
-// }

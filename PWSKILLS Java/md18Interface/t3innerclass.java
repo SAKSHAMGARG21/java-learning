@@ -28,9 +28,9 @@ class A{
 }
 public class t3innerclass {
     public static void main(String[] args) {
-        A obj= new A();
+        A obj = new A();
         // A.B obj1= obj.new B(); // without static keyword
-        A.B obj1= new A.B();
+        A.B obj1 = new A.B();
         obj.show();
         obj1.display();
     } 

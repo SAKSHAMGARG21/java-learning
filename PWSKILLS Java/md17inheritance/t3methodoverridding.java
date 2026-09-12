@@ -20,7 +20,7 @@ class helicopter extends aeroplane {
 
 class fighterplane extends aeroplane {
     public void fly() { // this is method Overridding
-        System.out.println("this is fighter plane method");
+        System.out.println("this is fighter plane fly method");
     }
 
     public void attack() { // spalized method
@@ -31,6 +31,9 @@ class fighterplane extends aeroplane {
 
 public class t3methodoverridding {
     public static void main(String[] args) {
-
+        aeroplane f1 = new fighterplane();
+        f1.takeoff();
+        f1.fly();
+        // f1.attack();
     }
 }

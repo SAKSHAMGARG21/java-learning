@@ -14,6 +14,6 @@ public class t1intro {
 
         // *************************************************************************
         System.out.println("task 2 started"); // this line of code in independent of previous code but this will not executed until the previous code excution not completed.
-        // this is because of  this code is single thread code. 
+        // this is because of this code is single thread code. 
     }
 }

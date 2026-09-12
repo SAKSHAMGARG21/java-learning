@@ -127,5 +127,4 @@ class Result {
         }
         return totalVal;
     }
-
 }

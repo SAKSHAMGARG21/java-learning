@@ -22,5 +22,4 @@ public class localAndInstance {
         System.out.println(obj1.a);
         System.out.println(nm);
     }
-
 }

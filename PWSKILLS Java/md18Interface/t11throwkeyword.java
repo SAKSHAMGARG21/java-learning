@@ -10,7 +10,6 @@ class Myexception extends Exception {
 }
 
 public class t11throwkeyword {
-
     public static void main(String[] args) {
         int a = 6;
         int b = 0;
@@ -26,7 +25,6 @@ public class t11throwkeyword {
             }
         } catch (Exception e) {
             System.out.println("error " + e);
-        }    
-        
+        }
     }
 }

@@ -34,6 +34,7 @@ public class hashmaptut {
         System.out.println("Keys: " + hashMap.keySet());
         System.out.println("Values: " + hashMap.values());
         System.out.println("Entries: " + hashMap.entrySet());
+        System.out.println("Entries: " + hashMap.size());
         // Apple->1
         // Cherry->3
         // Banana->2

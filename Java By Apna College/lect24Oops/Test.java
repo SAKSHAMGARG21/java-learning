@@ -2,14 +2,14 @@ interface A {
     void show();
 }
 
-class B implements A {
-    public void show() {
+interface B extends A {
+    default void show() { // 'default' key work is used to provide implementation of method in interface
         System.out.println("Class A from B");
     }
 }
 
-class C implements A {
-    public void show() {
+interface C extends A {
+    default void show() {
         System.out.println("Class A from C");
     }
 }
@@ -24,7 +24,7 @@ class D implements B, C {  // ERROR: Java does NOT support multiple class implem
 
 public class Test {
     public static void main(String[] args) {
-        D obj = new B();
+        D obj = new D();
         obj.show();  // No ambiguity now
     }
 }

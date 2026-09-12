@@ -11,6 +11,8 @@ public class Main {
         stack.push(20);
         stack.push(30);
 
+        stack.peek();
+
         // Using enhanced for-loop
         System.out.println("Using enhanced for-loop:");
         for (int num : stack) {

@@ -1,5 +1,5 @@
 import java.util.*;
-
+// https://leetcode.com/problems/n-queens/
 class Solution {
     public static boolean isSafe(int row, int col, char[][] board) {
 

@@ -12,9 +12,9 @@ public class f1l5 {
         // int a = n & mask;
 
         // if (a > 0)
-        //     System.out.println("Bit on the position " + p + " is =>" + 1);
+        //     System.out.println("Bit on the position " + p + " is => " + a);
         // else
-        //     System.out.println("Bit on the position " + p + " is =>" + 0);
+        //     System.out.println("Bit on the position " + p + " is => " + 0);
 
         // set the nth bit
         // int mask = 1 << p;

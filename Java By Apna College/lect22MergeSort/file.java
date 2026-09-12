@@ -1,4 +1,3 @@
-
 public class file {
 
     public static void mergearr(int[] arr, int st, int ed, int mid) {
@@ -32,9 +31,7 @@ public class file {
 
     public static void mergeSort(int[] arr, int st, int ed) {
 
-        if (st >= ed) {
-            return;
-        }
+        if (st >= ed) return;
 
         int mid = st + (ed - st) / 2;
 

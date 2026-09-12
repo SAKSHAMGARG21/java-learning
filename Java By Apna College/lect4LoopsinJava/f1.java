@@ -34,8 +34,5 @@ public class f1 {
         // for (int i = 0; i < n; i++) {
         //     System.out.println(table + " X " + (i+1) + " = "+ (table*(i+1)));
         // }
-        
-
-
     }
 }

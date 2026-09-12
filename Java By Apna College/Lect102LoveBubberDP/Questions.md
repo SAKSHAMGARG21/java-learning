@@ -40,6 +40,12 @@ Questions Links:
 
 KnapSack Problem:  https://www.naukri.com/code360/problems/0-1-knapsack_920542?topList=love-babbar-dsa-sheet-problems&leftPanelTab=0&utm_source=youtube&utm_medium=affiliate&utm_campaign=Lovebabbar&leftPanelTabValue=PROBLEM
 
+Lect 119: Longest Increasing Subsequence + Russian Doll LeetCode || DP + Binary Search
+Questions Links:
+
+LIS: https://www.geeksforgeeks.org/problems/longest-increasing-subsequence-1587115620/1
+Russian Doll: https://leetcode.com/problems/russian-doll-envelopes/description/
+
 Lect 125
 https://www.youtube.com/watch?v=YaMcX7sem70&list=PLDzeHZWIZsTryvtXdMr6rPh4IDexB5NIA&index=134&ab_channel=CodeHelp-byBabbar
 Questions Links:
