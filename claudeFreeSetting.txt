@@ -1,0 +1,38 @@
+{
+  // "env": {
+  //   "ANTHROPIC_API_KEY": "sk-5f27d40f9e576cb9-33c75d-c188ed22",
+  //   "ANTHROPIC_BASE_URL": "http://localhost:20128/v1",
+  //   "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+  //   "ANTHROPIC_DEFAULT_OPUS_MODEL": "antigravity/claude-opus-4-6-thinking",
+  //   "ANTHROPIC_DEFAULT_SONNET_MODEL": "antigravity/gemini-3.7-flash-high",
+  //   "ANTHROPIC_DEFAULT_HAIKU_MODEL": "antigravity/gemini-3.7-flash-medium",
+  //   "ANTHROPIC_DEFAULT_GEMINI_PRO_AGENT": "antigravity/gemini-pro-agent"
+  // },
+   "env": {
+    "ANTHROPIC_BASE_URL": "https://api.justwoker.icu",
+    "ANTHROPIC_AUTH_TOKEN": "sk-XheQfH2ZQa1fu2WcQBBser3fGBx9uQg72cnRW7gJmIkhSDHx",
+    "ANTHROPIC_MODEL": "claude-opus-4-8"
+  },
+  "modelOverrides": {
+    "claude-opus-4-8": "claude-opus-4-8",
+    "claude-opus-4-8-thinking": "claude-opus-4-8",
+    "claude-opus-5": "claude-opus-4-8",
+    "claude-opus-5-thinking": "claude-opus-4-8"
+  },
+  
+  "effortLevel": "xhigh",
+  "modelSettings": {
+    "claude-opus-4-8": {
+      "effortLevel": "xhigh"
+    }
+  },
+  // ---------------------------------------------------------------------
+  "statusLine": {
+    "type": "command",
+    "command": "node \"C:\\Users\\saksh\\.claude\\statusline.js\""
+  },
+  // "effortLevel": "low",
+  "tui": "fullscreen",
+  "theme": "dark",
+  "switchModelsOnFlag": false
+}

@@ -59,7 +59,7 @@ public class Learn2Comparable {
         // sort in ascending order
         // Collections.sort(nums, (i, j) -> i.age - j.age); // lambda in sort function
 
-        // advanced lambda function
+        // *** advanced lambda function
         Collections.sort(nums, (i, j) -> {
             if (i.age == j.age)
                 return i.name.compareTo(j.name);

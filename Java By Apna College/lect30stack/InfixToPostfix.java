@@ -1,4 +1,5 @@
 import java.util.*;
+import java.util.Stack;
 
 public class InfixToPostfix {
     static boolean isOperator(char ch) {
@@ -17,7 +18,7 @@ public class InfixToPostfix {
     }
 
     static String infixToPostfix(String infix) {
-        Stack<Character> stack = new Stack<>();
+        Stack<Character> stack = new Stack();
         StringBuilder result = new StringBuilder();
 
         for (char ch : infix.toCharArray()) {
@@ -29,7 +30,9 @@ public class InfixToPostfix {
                 while (!stack.isEmpty() && stack.peek() != '(') {
                     result.append(stack.pop());
                 }
-                stack.pop(); // remove '('
+                if (!stack.isEmpty()) {
+                    stack.pop(); // remove '('
+                }
             } else if (isOperator(ch)) {
                 while (!stack.isEmpty() && precedence(stack.peek()) >= precedence(ch)) {
                     if (ch == '^' && stack.peek() == '^') break; // right associative

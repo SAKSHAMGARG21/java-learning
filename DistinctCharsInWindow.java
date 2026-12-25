@@ -23,6 +23,10 @@ public class DistinctCharsInWindow {
     }
 
     public static void main(String[] args) {
-        countDistinctInWindow("aabcda", 3); // Output: 2 3 3 3
+        // countDistinctInWindow("aabcda", 3); // Output: 2 3 3 3
+        int a = 25;
+        a++;
+        int b = a;
+        System.out.println(b);
     }
 }

@@ -1,0 +1,39 @@
+Link : https://www.youtube.com/watch?v=Ks5szuhId3c
+
+1. Grid problems - BFS and DFS :
+ a. rotting oranges
+ b. number of islands
+ c. alien dictionaries
+ d. connected warships in a grid 
+ etc.
+
+2. DP:
+ a. climbing stairs
+ b. subset sum 
+ c. longest Inc subsequence
+ d. fibonacci
+ e. backtracking/recursion
+
+3. Arrays and intervals
+ a. insert intervals
+ b. merge and sort
+ c. cicular Tour (greedy)
+
+4. Strings
+ a. Remove Adjcent Duplicates
+ b. Next smallest palindrome
+
+5.Design Patterns
+ a. LRU cache
+ b. HashMap from scratch
+
+6. Basics - under presure
+ a. swap without 3rd var
+ b. bit tricks
+ c. Quick recursion
+
+
+
+
+
+

@@ -71,7 +71,7 @@ public class Main {
         deque.addFirst(10);
         deque.addLast(20);
         deque.addFirst(30);
-        
+        *
         // Remove elements from the front and back
         System.out.println("Removed from front: " + deque.removeFirst()); // 30
         System.out.println("Removed from back: " + deque.removeLast()); // 20
